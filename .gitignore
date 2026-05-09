@@ -1,0 +1,13 @@
+.DS_Store
+._*
+.vscode/
+.idea/
+*.o
+*.out
+*.exe
+*.class
+*.pyc
+__pycache__/
+*.mp4
+*.mov
+build/
